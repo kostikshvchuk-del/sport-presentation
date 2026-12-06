@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="THE ROOK — an English presentation about Levy Rozman (GothamChess) and how a chess move became a meme. Past Simple, Past Continuous, Past Perfect.">
+  <meta name="theme-color" content="#040906">
+  <title>THE ROOK — Levy Rozman / GothamChess</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#deck">Skip to slides</a>
+
+  <div class="bg" aria-hidden="true">
+    <div class="bg__glow"></div>
+    <div class="bg__grid"></div>
+    <div class="bg__snow"></div>
+    <div class="bg__phrases">
+      <span>THE ROOK!</span><span>CHECKMATE</span>
+    </div>
+  </div>
+  <div class="fx-vignette" aria-hidden="true"></div>
+
+  <header class="hud">
+    <div class="hud__left">
+      <span class="hud__logo"><span class="hud__dot"></span>gotham<span class="accent">.exe</span></span>
+      <span class="hud__divider" aria-hidden="true"></span>
+      <span class="hud__topic">LEVY ROZMAN</span>
+    </div>
+    <div class="hud__right">
+      <button class="signal-btn" id="signalBtn" type="button" hidden>PART II</button>
+      <span class="hud__counter" id="counter">01 / 10</span>
+      <button class="icon-btn" id="fullscreenBtn" type="button" title="Fullscreen (F)" aria-label="Toggle fullscreen">
+        <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M6 2H2v4M10 2h4v4M6 14H2v-4M10 14h4v-4"/></svg>
+      </button>
+    </div>
+  </header>
+  <div class="progress" aria-hidden="true"><span class="progress__bar" id="progressBar"></span></div>
+
+  <main class="deck" id="deck">
+
+    <section class="slide is-active" id="slide-1" aria-label="Title slide">
+      <div class="slide__inner">
+        <div class="cover-grid">
+          <div class="cover-copy">
+            <p class="kicker cover-presenter rv">Kostiantyn Shyvchuk · Class 2A</p>
+            <h1 class="h1 rv">THE <span class="h1__accent">ROOK</span></h1>
+            <p class="cover-sub rv">How a chess move became an internet joke.</p>
+            <ul class="legend rv" aria-label="Grammar colour key">
+              <li><span class="ps">Light green</span> — Past Simple</li>
+              <li><span class="pc">Light blue</span> — Past Continuous</li>
+              <li><span class="pp">Yellow</span> — Past Perfect</li>
+            </ul>
+            <p class="lead rv">Have you ever heard someone yell “THE ROOK!” over a chess move? That line <span class="ps">came</span> from Levy Rozman, better known as GothamChess.</p>
+            <p class="lead cover-code-note rv"><b>There’s a secret code hidden in the slides.</b> Write down what you find in your notebook or on a piece of paper.</p>
+          </div>
+
+          <figure class="levy-photo cover-photo rv">
+            <div class="winter-lights" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <img src="assets/levy-2023.jpg" width="844" height="1125" alt="Portrait of Levy Rozman.">
+            <figcaption>2023 <span class="date-reading">(twenty twenty-three)</span> · Photo by <a href="https://commons.wikimedia.org/wiki/File:Levy_Rozman_portrait_2023.jpg">Sigma</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide" id="slide-2" aria-label="Who is Levy Rozman">
+      <div class="slide__inner">
+        <p class="kicker rv">WHO IS LEVY ROZMAN?</p>
+        <div class="two-col">
+          <div>
+            <h2 class="h2 rv">THE INTERNET'S<br><span class="outline">CHESS TEACHER</span>.</h2>
+            <p class="lead rv">Levy Rozman <span class="ps">grew up</span> in Brooklyn. He <span class="ps">learned</span> chess at five and <span class="ps">played</span> in his first tournament at seven. By the time he <span class="ps">was</span> sixteen, he <span class="pp">had already become</span> a National Master.</p>
+            <div class="panel dict rv">
+              <p class="dict__word">GothamChess</p>
+              <ol class="dict__list">
+                <li>An American chess International Master, content creator and author.</li>
+                <li>He explains chess positions and reviews games online.</li>
+              </ol>
+            </div>
+          </div>
+          <div class="levy-profile rv">
+            <figure class="levy-photo">
+              <img src="assets/levy-rozman.jpg" width="720" height="914" alt="Levy Rozman speaking at the Collision conference.">
+              <figcaption>2024 <span class="date-reading">(twenty twenty-four)</span> · Piaras Ó Mídheach / Collision via Sportsfile · <a href="https://commons.wikimedia.org/wiki/File:Levy_Rozman_at_Collision_2024_(cropped).jpg">Source</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></figcaption>
+            </figure>
+            <div class="stat-list rv">
+              <div class="stat"><span class="stat__num">1995 <small class="date-reading">(nineteen ninety-five)</small></span><span class="stat__label"><b>born in Brooklyn</b>, New York, to Russian and Ukrainian parents</span></div>
+              <div class="stat"><span class="stat__num">16</span><span class="stat__label">age when he <b>became a National Master</b></span></div>
+              <div class="stat"><span class="stat__num">2018 <small class="date-reading">(twenty eighteen)</small></span><span class="stat__label">he <b>earned the International Master title</b></span></div>
+              <div class="stat"><span class="stat__num">2421</span><span class="stat__label">his <b>peak FIDE rating</b> — and 2520 in US Chess</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="tense-strip rv">
+          <span class="tense-strip__label">Name the tense of each bold verb</span>
+          <p>He <strong>earned</strong> the IM title in 2018 <span class="date-reading">(twenty eighteen)</span>.</p>
+          <p>While he <strong>was studying</strong> statistics at Baruch College, he <strong>was coaching</strong> New York schoolchildren.</p>
+          <p>By the time he <strong>started</strong> streaming, he <strong>had already taught</strong> chess in New York.</p>
+        </div>
+        <span class="frag frag--s2">6</span>
+      </div>
+    </section>
+
+    <section class="slide" id="slide-3" aria-label="Levy's origin story">
+      <div class="slide__inner">
+        <p class="kicker rv">ORIGIN STORY</p>
+        <h2 class="h2 rv">THREE YEARS<br><span class="outline">STUCK AT 2000</span></h2>
+        <p class="lead rv">For three years, Levy’s rating hardly <span class="ps">moved</span>. He nearly <span class="ps">quit</span> at fifteen. A year later, he <span class="ps">earned</span> the National Master title.</p>
+
+        <div class="timeline timeline--h">
+          <div class="tl-item rv">
+            <p class="tl-year">1995 <small class="date-reading">(nineteen ninety-five)</small> <span>Brooklyn</span></p>
+            <p class="tl-title">BORN</p>
+            <p class="tl-body">A first-generation American with Russian and Ukrainian roots.</p>
+          </div>
+          <div class="tl-item rv">
+            <p class="tl-year">2000 <small class="date-reading">(two thousand)</small> <span>age 5</span></p>
+            <p class="tl-title">FIRST CLASSES</p>
+            <p class="tl-body">His parents <span class="ps">signed</span> him up for chess lessons.</p>
+          </div>
+          <div class="tl-item rv">
+            <p class="tl-year">2008 <small class="date-reading">(two thousand and eight)</small> <span>age 12</span></p>
+            <p class="tl-title">RATING 2000</p>
+            <p class="tl-body">He <span class="ps">reached</span> a FIDE rating of 2000.</p>
+          </div>
+          <div class="tl-item rv">
+            <p class="tl-year">2011 <small class="date-reading">(twenty eleven)</small> <span>age 16</span></p>
+            <p class="tl-title">NATIONAL MASTER</p>
+            <p class="tl-body">After almost quitting, he <span class="ps">came back</span> and <span class="ps">earned</span> the title.</p>
+          </div>
+          <div class="tl-item rv">
+            <p class="tl-year">2018 <small class="date-reading">(twenty eighteen)</small> <span>IM</span></p>
+            <p class="tl-title">INTERNATIONAL MASTER</p>
+            <p class="tl-body">He <span class="ps">became</span> an International Master and <span class="ps">started</span> streaming.</p>
+          </div>
+        </div>
+
+        <div class="tense-strip rv">
+          <span class="tense-strip__label">Name the tense of each bold verb</span>
+          <p>By the time he <strong>earned</strong> the IM title in 2018 <span class="date-reading">(twenty eighteen)</span>, he <strong>had held</strong> the National Master title for seven years.</p>
+          <p>When his rating <strong>hit</strong> 2000, he <strong>was still studying</strong> at school.</p>
+        </div>
+        <span class="frag frag--s3">2</span>
+      </div>
+    </section>
+
+    <section class="slide" id="slide-4" aria-label="The content machine">
+      <div class="slide__inner">
+        <p class="kicker rv">LEVY ON TWITCH AND YOUTUBE</p>
+        <div class="two-col">
+          <div>
+            <h2 class="h2 rv">FROM LATE NIGHTS<br><span class="outline">TO A MILLION SUBS</span></h2>
+            <p class="lead rv">Levy <span class="ps">started</span> streaming in 2018 <span class="date-reading">(twenty eighteen)</span>. Early on, he often <span class="ps">went</span> live late at night. In 2020 <span class="date-reading">(twenty twenty)</span>, more people <span class="pc">were playing</span> chess online, and <i>The Queen’s Gambit</i> <span class="ps">gave</span> them one more reason to try it.</p>
+            <div class="stat-list stat-list--row rv">
+              <div class="stat"><span class="stat__num">2018 <small class="date-reading">(twenty eighteen)</small></span><span class="stat__label">his <b>Twitch debut</b></span></div>
+              <div class="stat"><span class="stat__num">2020 <small class="date-reading">(twenty twenty)</small></span><span class="stat__label">the <b>pandemic chess boom</b></span></div>
+              <div class="stat"><span class="stat__num">1M+</span><span class="stat__label">YouTube subscribers by <b>mid-2021 <span class="date-reading">(mid-twenty twenty-one)</span></b></span></div>
+              <div class="stat"><span class="stat__num">1B+</span><span class="stat__label">total views — a <b>first for chess</b></span></div>
+            </div>
+          </div>
+          <figure class="levy-photo broadcast-photo rv">
+            <img src="assets/levy-botez-2019.jpg" width="1280" height="720" alt="Alexandra Botez and Levy Rozman commentating the PRO Chess League.">
+            <figcaption>Botez and Rozman on commentary in 2019 <span class="date-reading">(twenty nineteen)</span> · <a href="https://commons.wikimedia.org/wiki/File:Alexandra_Botez_and_Levy_Rozman_commentating_Pro_Chess_League_in_2019.png">PRO Chess League</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></figcaption>
+          </figure>
+        </div>
+        <div class="tense-strip rv">
+          <span class="tense-strip__label">Name the tense of each bold verb</span>
+          <p>He <strong>left</strong> his teaching job and <strong>became</strong> a full-time streamer.</p>
+          <p>While people <strong>were spending</strong> more time at home, his audience <strong>was growing</strong>.</p>
+          <p>By mid-2021 <span class="date-reading">(mid-twenty twenty-one)</span>, his YouTube channel <strong>had reached</strong> a million subscribers.</p>
+        </div>
+        <span class="frag frag--s4">5.7</span>
+      </div>
+    </section>
+
+    <section class="slide" id="slide-5" aria-label="The Rook meme">
+      <div class="slide__inner">
+        <p class="kicker rv">THE ROOK GOES VIRAL</p>
+        <div class="two-col">
+          <div>
+            <h2 class="h2 rv">AND HE<br>SACRIFICES...<br><span class="outline">THE ROOK!</span></h2>
+            <p class="lead rv">A rook is worth five points in chess. Giving one away can make sense if you get a better position or even checkmate. Levy <span class="ps">spotted</span> a sacrifice like that and <span class="ps">shouted</span>, “THE ROOK!”</p>
+          </div>
+          <div class="rook-card rv" id="rookCard">
+            <div class="rook-card__piece" aria-hidden="true"></div>
+            <p class="rook-card__callout" id="rookCallout">THE ROOK!</p>
+            <button class="btn btn--ghost" id="rookReplay" type="button">PLAY THE MOMENT</button>
+          </div>
+        </div>
+        <div class="tense-strip rv">
+          <span class="tense-strip__label">Name the tense of each bold verb</span>
+          <p>Levy <strong>was explaining</strong> the position when he <strong>got</strong> to the rook sacrifice.</p>
+          <p>He <strong>paused</strong> before he <strong>shouted</strong> the last two words.</p>
+          <p>The player <strong>had already made</strong> the move when Levy <strong>covered</strong> the game.</p>
+        </div>
+        <span class="frag frag--s5">4</span>
+      </div>
+    </section>
+
+    <section class="slide" id="slide-6" aria-label="The Rook versus the World">
+      <div class="slide__inner">
+        <p class="kicker rv">THE ROOK vs THE WORLD</p>
+        <div class="game-layout">
+          <div class="game-story">
+            <h2 class="h2 rv">225,000 PLAYERS<br><span class="outline">AGAINST LEVY</span></h2>
+            <p class="lead rv">In November 2025 <span class="date-reading">(November twenty twenty-five)</span>, the Chess.com community <span class="ps">played</span> White and Levy <span class="ps">played</span> Black. White <span class="ps">took</span> the rook he <span class="pp">had left</span> on h5. On move 41, Levy <span class="ps">delivered</span> checkmate with his other rook.</p>
+            <div class="scoreboard rv">
+              <div class="scoreboard__side">
+                <p class="scoreboard__label">the world</p>
+                <p class="scoreboard__name">225,000 players</p>
+              </div>
+              <div class="scoreboard__result">
+                <span>0</span><i>:</i><span>1</span>
+                <small>41 moves</small>
+              </div>
+              <div class="scoreboard__side scoreboard__side--right">
+                <p class="scoreboard__label">the teacher</p>
+                <p class="scoreboard__name">Levy Rozman</p>
+              </div>
+            </div>
+          </div>
+          <section class="game-replay rv" aria-label="GothamChess vs. The World game replay">
+            <div class="game-board" id="gameBoard" role="img" aria-label="Chessboard, initial position"></div>
+            <p class="game-status" id="gameStatus" aria-live="polite">Starting position</p>
+            <div class="game-controls">
+              <button class="btn btn--ghost" id="gameBack" type="button" aria-label="Previous chess move">Prev</button>
+              <input id="gameSeek" type="range" min="0" max="0" value="0" aria-label="Chess move">
+              <button class="btn btn--ghost" id="gameNext" type="button" aria-label="Next chess move">Next</button>
+            </div>
+            <div class="game-jumps">
+              <button class="btn btn--ghost" id="gameSacrifice" type="button">ROOK SACRIFICE</button>
+              <button class="btn btn--ghost" id="gameMate" type="button">CHECKMATE</button>
+              <a class="source-link" href="https://www.chess.com/news/view/gothamchess-beats-the-world-recap">Match recap</a>
+            </div>
+          </section>
+          <div class="tense-strip rv">
+            <span class="tense-strip__label">Name the tense of each bold verb</span>
+            <p>The World <strong>voted</strong>, Levy <strong>moved</strong>, and the game <strong>ended</strong> in checkmate.</p>
+            <p>While the community <strong>was voting</strong> on moves, Levy <strong>was playing</strong> on his own.</p>
+            <p>By the time the game <strong>ended</strong>, Levy <strong>had already sacrificed</strong> a rook.</p>
+          </div>
+        </div>
+        <span class="frag frag--s6">2</span>
+      </div>
+    </section>
+
+    <section class="slide" id="slide-7" aria-label="Why the meme works">
+      <div class="slide__inner">
+        <p class="kicker rv">THE MEME</p>
+        <h2 class="h2 rv">WHY THE JOKE<br><span class="outline">STUCK</span></h2>
+        <p class="lead rv">The pause is what makes it funny. You hear “and he sacrifices,” then you get a second to guess what he’s going to say. Even if you’ve never played chess, you can shout the last two words with him.</p>
+        <div class="rule-grid">
+          <div class="rule rv"><span class="rule__txt"><b>visual</b><br>a rook is easy to recognise</span></div>
+          <div class="rule rv"><span class="rule__txt"><b>repeatable</b><br>a short line with a pause</span></div>
+          <div class="rule rv"><span class="rule__txt"><b>theatrical</b><br>he shouts the last two words</span></div>
+          <div class="rule rv"><span class="rule__txt"><b>remixable</b><br>easy to cut into a short clip</span></div>
+        </div>
+        <p class="meme-line rv">“And he sacrifices…” <strong>“…THE ROOK!”</strong></p>
+        <div class="tense-strip rv">
+          <span class="tense-strip__label">Name the tense of each bold verb</span>
+          <p>Viewers <strong>cut</strong> the moment out of longer videos and <strong>shared</strong> it.</p>
+          <p>As the clip <strong>was spreading</strong>, viewers <strong>were making</strong> their own edits.</p>
+          <p>Before the catchphrase <strong>went</strong> viral, Levy <strong>had already built</strong> an audience on YouTube.</p>
+        </div>
+        <span class="frag frag--s7">1</span>
+      </div>
+    </section>
+
+    <section class="slide" id="slide-8" aria-labelledby="tenseQuizTitle">
+      <div class="slide__inner">
+        <h2 class="h2 rv" id="tenseQuizTitle">NAME <span class="outline">THE TENSE</span></h2>
+        <p class="lead rv">Which tense is each bold verb phrase in? Explain your choice.</p>
+        <div class="tense-grid">
+          <div class="tense-card rv">
+            <p>By the time Levy started streaming, he <strong class="pp">had already taught</strong> chess in New York.</p>
+          </div>
+          <div class="tense-card rv">
+            <p>Levy <strong class="ps">started</strong> streaming in 2018 <span class="date-reading">(twenty eighteen)</span>.</p>
+            <p>He <strong class="ps">didn’t start</strong> in 2020 <span class="date-reading">(twenty twenty)</span>.</p>
+          </div>
+          <div class="tense-card rv">
+            <p>Levy <strong class="pc">was explaining</strong> the game when he shouted “THE ROOK!”</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide" id="slide-9" aria-label="The verdict">
+      <div class="slide__inner">
+        <p class="kicker rv">WHAT WE LEARNED</p>
+        <h2 class="h2 rv">WHAT LEVY <span class="outline">DID WELL</span></h2>
+        <div class="points">
+          <div class="point rv"><span class="point__num">01</span><p>He <span class="ps">explained</span> what was happening on the board in plain English.</p></div>
+          <div class="point rv"><span class="point__num">02</span><p>He <span class="ps">got</span> excited about the good moves, so viewers had a reason to pay attention.</p></div>
+          <div class="point rv"><span class="point__num">03</span><p>He <span class="ps">gave</span> people a joke they could share, even if they didn’t know how to play.</p></div>
+        </div>
+        <div class="tense-strip rv">
+          <span class="tense-strip__label">Name the tense of each bold verb</span>
+          <p>While viewers <strong>were laughing</strong> at his reaction, they <strong>were also learning</strong> why the move worked.</p>
+          <p>By the time the clip <strong>went</strong> viral, Levy <strong>had already spent</strong> years teaching chess.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide" id="slide-10" aria-label="Thank you">
+      <div class="slide__inner">
+        <p class="kicker rv">ONE LAST THING</p>
+        <div class="end-grid">
+          <div>
+            <h2 class="h2 end-title rv">THANK<br><span class="outline">YOU</span></h2>
+            <p class="lead rv">Thanks for listening! We <span class="ps">looked</span> at how Levy got into chess, what he <span class="pc">was doing</span> when the meme took off, and what he <span class="pp">had already achieved</span> before then.</p>
+            <p class="qa rv">QUESTIONS?<span class="caret"></span></p>
+          </div>
+          <div class="end-side">
+            <div class="term rv" aria-label="Final status log">
+              <div class="term__bar">
+                <span class="term__dot term__dot--r"></span><span class="term__dot term__dot--y"></span><span class="term__dot term__dot--g"></span>
+                <span class="term__title">presentation — final status</span>
+              </div>
+              <div class="term__body">
+                <p class="term__line">Ready to open Part II?</p>
+                <p class="status__line"><span class="dim">Bonus slide</span><span id="endSignalStatus" class="locked">LOCKED</span></p>
+                <button class="btn btn--signal" id="consoleBtn" type="button" aria-haspopup="dialog">ACTIVATE CONSOLE</button>
+                <button class="btn btn--signal" id="endOpenBtn" type="button" hidden>OPEN PART II</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide slide--secret" id="slide-secret" aria-label="Bonus slide: part two teaser" hidden>
+      <div class="slide__inner">
+        <p class="kicker kicker--amber rv">PART II: GTA VI PARODY</p>
+        <h2 class="h2 secret-title rv" id="secretTitle" tabindex="-1">TOMASZ <span class="h1__accent">PANAS</span></h2>
+        <p class="lead rv">Mr. Panas teaches us English and likes GTA VI. So we imagined what would happen if he brought a controller to class.</p>
+
+        <div class="secret-grid">
+          <div class="secret-copy">
+            <div class="panel profile rv">
+              <p class="panel__label">fictional GTA VI player profile</p>
+              <div class="profile__row"><span>alias</span><b>Mr. Past Perfect</b></div>
+              <div class="profile__row"><span>title</span><b>Three-time in-game bank heist champion</b></div>
+              <div class="profile__row"><span>loadout</span><b>controller · whiteboard marker · irregular verbs</b></div>
+            </div>
+            <div class="panel story rv">
+              <p class="panel__label">mission log</p>
+              <h3 class="story__title">THE PAST PERFECT HEIST</h3>
+              <p>We <span class="pc">were practising</span> irregular verbs while Mr. Panas <span class="pc">was playing</span> GTA VI. By the time the bell <span class="ps">rang</span>, he <span class="pp">had pulled off</span> his third bank heist in the game. He <span class="ps">put</span> down the controller and <span class="ps">asked</span>, “Okay, what’s the past tense of <i>steal</i>?”</p>
+            </div>
+          </div>
+          <figure class="secret-picture rv">
+            <img src="pixlr-image-6b154e496dc78947295a3b96.png" width="1024" height="1024" alt="Tomasz Panas posing with one arm raised.">
+          </figure>
+        </div>
+
+        <div class="secret-actions rv">
+          <button class="btn btn--ghost" id="backToPart1" type="button">BACK TO PART I</button>
+        </div>
+      </div>
+    </section>
+
+    <div class="slide-pixels" id="slidePixels" aria-hidden="true"></div>
+  </main>
+
+  <footer class="nav">
+    <button class="nav-btn" id="prevBtn" type="button" aria-label="Previous slide">
+      <span aria-hidden="true">←</span><span class="nav-btn__label">prev</span>
+    </button>
+    <div class="dots" id="dots" role="tablist" aria-label="Slides"></div>
+    <p class="nav__hint" aria-hidden="true">Arrow keys to change slides</p>
+    <button class="nav-btn" id="nextBtn" type="button" aria-label="Next slide">
+      <span class="nav-btn__label">next</span><span aria-hidden="true">→</span>
+    </button>
+  </footer>
+
+  <dialog class="console" id="consoleDialog" aria-labelledby="consoleTitle">
+    <header class="console__bar">
+      <span class="console__icon" aria-hidden="true">&gt;_</span>
+      <h2 class="console__title" id="consoleTitle">gotham.exe <span>/ terminal</span></h2>
+      <span class="console__state" id="consoleState">LOCKED</span>
+      <button class="console__close" id="closeConsoleBtn" type="button" aria-label="Close terminal" title="Close terminal (Esc)">×</button>
+    </header>
+    <div class="console__log" id="consoleLog" role="log" aria-label="Terminal output" tabindex="0"></div>
+    <form id="consoleForm">
+      <div class="console__line">
+        <span class="console__prompt" aria-hidden="true">guest@gotham<span>:~$</span></span>
+        <input id="consoleCommand" type="text" aria-label="Terminal command" placeholder="Type a command" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="120" autofocus>
+        <button class="console__run" id="consoleRun" type="submit" aria-label="Run command" title="Run command (Enter)">↵</button>
+      </div>
+    </form>
+    <footer class="console__footer">
+      <button class="console__help" id="consoleHelp" type="button">help</button>
+      <span><kbd>↑↓</kbd> history <kbd>Esc</kbd> close</span>
+    </footer>
+  </dialog>
+
+  <noscript>
+    <p style="position:fixed;inset:auto 0 0 0;z-index:999;background:#3dff8b;color:#04110a;padding:14px;text-align:center;font-family:monospace;">This presentation needs JavaScript to switch slides.</p>
+  </noscript>
+
+  <script src="js/app.js"></script>
+  <script src="js/game.js"></script>
+</body>
+</html>
