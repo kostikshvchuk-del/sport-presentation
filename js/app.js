@@ -34,6 +34,7 @@
   const backToPart1 = document.getElementById("backToPart1");
   const rookCard = document.getElementById("rookCard");
   const rookReplay = document.getElementById("rookReplay");
+  const rookSound = document.getElementById("rookSound");
 
   let order = normalSlides.slice();
   let current = 0;
@@ -101,6 +102,7 @@
     revealItems.forEach((el) => el.classList.add("is-in"));
 
     rookCard.classList.remove("is-replaying");
+    rookSound.pause();
     active.scrollTop = 0;
     updateHud();
     renderDots();
@@ -259,6 +261,10 @@
     rookCard.classList.remove("is-replaying");
     void rookCard.offsetWidth;
     rookCard.classList.add("is-replaying");
+    rookSound.currentTime = 0;
+    rookSound.play().catch((error) => {
+      if (error.name !== "AbortError") console.warn("Could not play the rook sound.", error);
+    });
   });
 
   prevBtn.addEventListener("click", prevSlide);
